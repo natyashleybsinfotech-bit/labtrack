@@ -1,0 +1,6 @@
+{
+  "name": "LabTrack — Computer Laboratory Asset & Maintenance Management",
+  "description": "A centralized web-based computer laboratory asset and maintenance management system with role-based access, repair tracking, audit logs, and database backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

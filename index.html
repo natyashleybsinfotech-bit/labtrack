@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Labtrack</title>
+    <meta name="description" content="A centralized web-based computer laboratory asset and maintenance management system with role-based access, repair tracking, audit logs, and database backup." />
+    <meta property="og:title" content="LabTrack — Computer Laboratory Asset & Maintenance Management" />
+    <meta property="og:description" content="A centralized web-based computer laboratory asset and maintenance management system with role-based access, repair tracking, audit logs, and database backup." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      if (localStorage.getItem('labtrack-theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased font-sans">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
